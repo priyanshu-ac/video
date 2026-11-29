@@ -34,7 +34,7 @@ from aiogram.types import (
 
 # ============================ CONFIG ============================
 BOT_TOKEN = "9050921094:AAEwBnRzomwDV-Ph8ZXfB8RvwG-TOsp7KtQ"
-OWNER_IDS = [6506909666,7406941871]          # owner(s): sab permission + admins add/edit/remove sirf inhe
+OWNER_IDS = [7406941871]          # owner(s): sab permission + admins add/edit/remove sirf inhe
 DB_PATH = "bot.db"
 ORDER_EXPIRY_MIN = 10            # UPI order expiry (minutes)
 POLL_EVERY = 5                   # payment status check interval (seconds)
